@@ -60,3 +60,7 @@ estructura del programa se mantiene como se entregó.
 Michael Lata ([@Whiteherobot](https://github.com/Whiteherobot))
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
